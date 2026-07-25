@@ -1,0 +1,44 @@
+# Reference papers (keep locally, don't push to GitHub)
+*.pdf
+*.pptx
+*.docx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Data and models (large files)
+data/raw/
+data/processed/*.json
+data/processed/*.pt
+checkpoints/
+*.pt
+*.pth
+*.bin
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets
+.env
+*.key
+
+# Logs
+logs/
+*.log
+wandb/
+
+# Keep sample data folder structure
+!data/.gitkeep
+!checkpoints/.gitkeep
